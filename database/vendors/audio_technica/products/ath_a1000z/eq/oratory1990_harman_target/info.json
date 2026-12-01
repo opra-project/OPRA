@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/4ksvkmasirck5wlmzzdhv/Audio-Technica-ATH-A1000Z.pdf?rlkey=oedtifhgzzmmziujsj44yg68x&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -5.5,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 120,
+        "gain_db": -5.3,
+        "q": 0.65
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 300,
+        "gain_db": 2,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 980,
+        "gain_db": -1.9,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2050,
+        "gain_db": -5,
+        "q": 2.8
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3000,
+        "gain_db": 5,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3400,
+        "gain_db": 3,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4100,
+        "gain_db": -4.2,
+        "q": 6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 6050,
+        "gain_db": -3,
+        "q": 6
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 8000,
+        "gain_db": -5,
+        "q": 0.71
+      }
+    ]
+  }
+}

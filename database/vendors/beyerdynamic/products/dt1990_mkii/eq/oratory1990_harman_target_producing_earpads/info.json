@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target • Producing earpads",
+  "link": "https://www.dropbox.com/scl/fi/9r1bbucbrix821n1yc26a/Beyerdynamic-DT1990-mk.II-Producing-earpads.pdf?rlkey=9ia55fgj1yljr6lu5o4tlqtki&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -4.7,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 70,
+        "gain_db": -4.3,
+        "q": 0.3
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 230,
+        "gain_db": -1.8,
+        "q": 0.9
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 610,
+        "gain_db": 1.3,
+        "q": 2
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2700,
+        "gain_db": 2,
+        "q": 3
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3500,
+        "gain_db": 3,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3900,
+        "gain_db": -5.4,
+        "q": 2.3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5700,
+        "gain_db": -2,
+        "q": 6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 9000,
+        "gain_db": -7,
+        "q": 2
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": -3,
+        "q": 0.71
+      }
+    ]
+  }
+}

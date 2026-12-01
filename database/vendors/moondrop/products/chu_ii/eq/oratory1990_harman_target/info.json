@@ -1,0 +1,59 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/hhv9b0ka9zlbilekk5911/Moondrop-Chu-II.pdf?rlkey=n4d3jpxgk26eam36f2i1qcn45&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -2.4,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 110,
+        "gain_db": 0,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 195,
+        "gain_db": -2.7,
+        "q": 0.57
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 900,
+        "gain_db": 2.1,
+        "q": 0.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1300,
+        "gain_db": -2.1,
+        "q": 1.3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3000,
+        "gain_db": -1.7,
+        "q": 1.6
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3000,
+        "gain_db": 1,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5600,
+        "gain_db": 2,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": -1,
+        "q": 0.71
+      }
+    ]
+  }
+}

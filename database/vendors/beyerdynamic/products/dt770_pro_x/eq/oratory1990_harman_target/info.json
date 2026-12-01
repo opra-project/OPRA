@@ -1,6 +1,7 @@
 {
   "author": "oratory1990",
   "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/a7ixw8kq8v11628c45nkq/Beyerdynamic-DT770-Pro-X.pdf?rlkey=8obkpcxgxnd0xa0ee4jw7izpq&dl=0",
   "type": "parametric_eq",
   "parameters": {
     "gain_db": -5.9,

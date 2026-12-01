@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/tsvwr3l07vbk8c5zpd7sp/Logitech-H570e.pdf?rlkey=ac1aco0n5c1h4gpver846w31r&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -6,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 100,
+        "gain_db": -2.7,
+        "q": 0.7
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 270,
+        "gain_db": 2,
+        "q": 1.2
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 800,
+        "gain_db": -1.6,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1900,
+        "gain_db": 5,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2350,
+        "gain_db": -2,
+        "q": 5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3200,
+        "gain_db": 5.3,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 4000,
+        "gain_db": -1,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 8000,
+        "gain_db": -2,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 4,
+        "q": 0.71
+      }
+    ]
+  }
+}

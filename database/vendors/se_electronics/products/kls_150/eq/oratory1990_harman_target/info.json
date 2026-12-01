@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/qbng4c3mlvjc60geq0ieb/SE-Electronics-KLS-150.pdf?rlkey=2malvgvs840lmk3p5yxcv3etl&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -3.8,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 90,
+        "gain_db": -2.5,
+        "q": 3
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": -6,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 130,
+        "gain_db": -6.5,
+        "q": 1.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 230,
+        "gain_db": 5,
+        "q": 0.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1050,
+        "gain_db": -1.8,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 2000,
+        "gain_db": 1,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3060,
+        "gain_db": -5.9,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4600,
+        "gain_db": 2,
+        "q": 2
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5550,
+        "gain_db": -7.5,
+        "q": 3.5
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 14000,
+        "gain_db": 1,
+        "q": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target • closed back",
+  "link": "https://www.dropbox.com/scl/fi/gfpvorr2zc5rdeys744mo/Sash-Matrix-closed-back.pdf?rlkey=abbvgdqr4cfkluv6lasaughio&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -4.6,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 26,
+        "gain_db": -5,
+        "q": 0.71
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 280,
+        "gain_db": 1.9,
+        "q": 0.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1600,
+        "gain_db": -9.6,
+        "q": 0.9
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1680,
+        "gain_db": -1.2,
+        "q": 5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2600,
+        "gain_db": 1,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3000,
+        "gain_db": -1,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4850,
+        "gain_db": -1.1,
+        "q": 7
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 8000,
+        "gain_db": -6,
+        "q": 0.8
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 16000,
+        "gain_db": 9,
+        "q": 0.8
+      }
+    ]
+  }
+}

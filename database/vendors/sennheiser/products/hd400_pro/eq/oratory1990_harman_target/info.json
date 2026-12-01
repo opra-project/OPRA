@@ -1,0 +1,65 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/3qx1l65h1buil3pbsfkzi/Sennheiser-HD400-Pro.pdf?rlkey=cyeir6os4zen783f9nlp7oe5h&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -10,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 28,
+        "gain_db": 4.5,
+        "q": 0.71
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 600,
+        "gain_db": 2.5,
+        "q": 0.3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1200,
+        "gain_db": -2.3,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3000,
+        "gain_db": 5,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3050,
+        "gain_db": -1.2,
+        "q": 3.5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4350,
+        "gain_db": -3,
+        "q": 6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5600,
+        "gain_db": -1,
+        "q": 3
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 9000,
+        "gain_db": -2,
+        "q": 0.71
+      }
+    ]
+  }
+}

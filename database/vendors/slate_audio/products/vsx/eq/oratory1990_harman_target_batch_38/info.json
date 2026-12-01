@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target • batch 38",
+  "link": "https://www.dropbox.com/scl/fi/1xajoj8ft04fty3tprz84/Slate-Audio-VSX-batch-38.pdf?rlkey=1zw0nycfj2dvsh1p24hmyshx4&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -10.3,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 6.8,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 102,
+        "gain_db": -2.1,
+        "q": 1.8
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 142,
+        "gain_db": -3.6,
+        "q": 1.3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 330,
+        "gain_db": 2.5,
+        "q": 1.5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 830,
+        "gain_db": -1,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2800,
+        "gain_db": -0.7,
+        "q": 4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 1600,
+        "gain_db": 8,
+        "q": 0.6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4800,
+        "gain_db": 3.6,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5570,
+        "gain_db": -6,
+        "q": 7
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 9000,
+        "gain_db": -3,
+        "q": 0.8
+      }
+    ]
+  }
+}

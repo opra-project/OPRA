@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/u4pbcfgz42czqmvnqrunv/Sennheiser-IE100-Pro.pdf?rlkey=pbqsmjyd6u85p0lqlfoz6rszk&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -7.9,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 87,
+        "gain_db": -2.2,
+        "q": 0.7
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 110,
+        "gain_db": 3,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 220,
+        "gain_db": -1.9,
+        "q": 0.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 750,
+        "gain_db": 0.9,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1400,
+        "gain_db": -1.5,
+        "q": 1.6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3100,
+        "gain_db": 9.3,
+        "q": 0.75
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 4000,
+        "gain_db": -3,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5900,
+        "gain_db": -2.2,
+        "q": 5
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 2,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 13000,
+        "gain_db": -8,
+        "q": 4
+      }
+    ]
+  }
+}

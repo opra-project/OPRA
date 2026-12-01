@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/c890038gz57z3faa7tvox/Vic-Firth-Stereo-Isolation-Headphones.pdf?rlkey=an40cisf6qvohp08kjmt8397l&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -5.5,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 130,
+        "gain_db": -7,
+        "q": 0.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1480,
+        "gain_db": -4.5,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3000,
+        "gain_db": -4,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3050,
+        "gain_db": -2,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3450,
+        "gain_db": -2,
+        "q": 5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4100,
+        "gain_db": 5,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5000,
+        "gain_db": -7.3,
+        "q": 3.5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 7700,
+        "gain_db": -4,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 5,
+        "q": 0.71
+      }
+    ]
+  }
+}

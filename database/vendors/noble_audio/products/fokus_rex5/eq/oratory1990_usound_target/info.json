@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "USound Target",
+  "link": "https://www.dropbox.com/scl/fi/m5myy7i8hjdkbgd1p83j9/Noble-Fokus-Rex5-USound.pdf?rlkey=wq6q8pgbqxyb724382dy21ter&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -5.6,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 20,
+        "gain_db": 5.5,
+        "q": 0.8
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 110,
+        "gain_db": 2.5,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 800,
+        "gain_db": 2.9,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2000,
+        "gain_db": -5,
+        "q": 1
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 2500,
+        "gain_db": 5,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3100,
+        "gain_db": -2.5,
+        "q": 5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5000,
+        "gain_db": 5.5,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4750,
+        "gain_db": -4,
+        "q": 5
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 8000,
+        "gain_db": -4,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 10500,
+        "gain_db": -11,
+        "q": 2
+      }
+    ]
+  }
+}

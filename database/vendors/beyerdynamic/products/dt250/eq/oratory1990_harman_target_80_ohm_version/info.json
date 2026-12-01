@@ -4,37 +4,49 @@
   "link": "https://www.dropbox.com/s/3f9bcr81xr7zljm/Beyerdynamic%20DT250%20%2880%20Ohm%29.pdf?dl=0",
   "type": "parametric_eq",
   "parameters": {
-    "gain_db": -6.9,
+    "gain_db": -5,
     "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 50,
+        "gain_db": -1.9,
+        "q": 1
+      },
       {
         "type": "low_shelf",
         "frequency": 105,
-        "gain_db": 5.5,
+        "gain_db": 4.5,
         "q": 0.71
       },
       {
         "type": "peak_dip",
-        "frequency": 155,
-        "gain_db": 2.5,
-        "q": 1.6
+        "frequency": 160,
+        "gain_db": -0.5,
+        "q": 1.4
       },
       {
         "type": "peak_dip",
-        "frequency": 920,
-        "gain_db": -1,
-        "q": 2
+        "frequency": 880,
+        "gain_db": -1.9,
+        "q": 2.5
       },
       {
         "type": "peak_dip",
-        "frequency": 1850,
-        "gain_db": -2.7,
-        "q": 1.6
+        "frequency": 1870,
+        "gain_db": -4.1,
+        "q": 1.4
       },
       {
         "type": "high_shelf",
         "frequency": 3000,
-        "gain_db": 8,
-        "q": 0.71
+        "gain_db": 6.5,
+        "q": 0.6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3150,
+        "gain_db": -1,
+        "q": 2
       },
       {
         "type": "peak_dip",
@@ -53,12 +65,6 @@
         "frequency": 11000,
         "gain_db": -6,
         "q": 0.71
-      },
-      {
-        "type": "peak_dip",
-        "frequency": 14200,
-        "gain_db": -4,
-        "q": 6
       }
     ]
   }

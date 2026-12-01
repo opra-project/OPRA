@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/1i2pw97cplaez17w9srbq/Shure-SE425.pdf?rlkey=o95a17idgnn4jofcdh223tylg&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -15.7,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 85,
+        "gain_db": -3,
+        "q": 0.8
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 110,
+        "gain_db": 10,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 300,
+        "gain_db": -1.8,
+        "q": 0.8
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 1000,
+        "gain_db": 2.7,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1330,
+        "gain_db": -2,
+        "q": 1.8
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3800,
+        "gain_db": -2.9,
+        "q": 3.2
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 4000,
+        "gain_db": 1,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5100,
+        "gain_db": 4,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 7220,
+        "gain_db": -7,
+        "q": 5
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 12,
+        "q": 0.71
+      }
+    ]
+  }
+}

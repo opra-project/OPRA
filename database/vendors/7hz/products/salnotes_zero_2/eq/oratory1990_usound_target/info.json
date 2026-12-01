@@ -1,0 +1,53 @@
+{
+  "author": "oratory1990",
+  "details": "USound Target",
+  "link": "https://www.dropbox.com/scl/fi/us0xfcxe24r6e3yrhb5fz/7Hz-Salnotes-Zero-2-USound.pdf?rlkey=d6m5r40tdcgejxh11z1eune13&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -6.3,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 100,
+        "gain_db": 1,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 900,
+        "gain_db": 1.5,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1400,
+        "gain_db": -3.3,
+        "q": 1.2
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3100,
+        "gain_db": 6.5,
+        "q": 0.5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3200,
+        "gain_db": -3,
+        "q": 0.9
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 0,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 10500,
+        "gain_db": -8,
+        "q": 1.4
+      }
+    ]
+  }
+}

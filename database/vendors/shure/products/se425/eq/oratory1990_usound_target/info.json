@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "USound Target",
+  "link": "https://www.dropbox.com/scl/fi/2x42ru5q23plxo9x539kt/Shure-SE425-USound1V1.pdf?rlkey=ql0idx1giki3ppikyrzpejr2d&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -13,
+    "bands": [
+      {
+        "type": "peak_dip",
+        "frequency": 60,
+        "gain_db": -1.5,
+        "q": 1
+      },
+      {
+        "type": "low_shelf",
+        "frequency": 110,
+        "gain_db": 10,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 420,
+        "gain_db": -1.2,
+        "q": 0.8
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 870,
+        "gain_db": 0.6,
+        "q": 2
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1330,
+        "gain_db": -2,
+        "q": 2
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3800,
+        "gain_db": -2.9,
+        "q": 3.2
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 4000,
+        "gain_db": 1,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5100,
+        "gain_db": 4,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 7220,
+        "gain_db": -5,
+        "q": 5
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 12,
+        "q": 0.71
+      }
+    ]
+  }
+}

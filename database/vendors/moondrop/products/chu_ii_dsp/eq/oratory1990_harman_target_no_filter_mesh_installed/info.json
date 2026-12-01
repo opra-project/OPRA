@@ -1,0 +1,47 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target • no filter mesh installed",
+  "link": "https://www.dropbox.com/scl/fi/e7mtdnn8v53lpzayrm8nh/Moondrop-Chu-II-DSP-no-filter.pdf?rlkey=4h9i7pf3cci8h3x3ldcfiqngn&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -3.1,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 3,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 200,
+        "gain_db": 1.5,
+        "q": 1.3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2530,
+        "gain_db": -9,
+        "q": 2.3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3400,
+        "gain_db": 4.7,
+        "q": 1.9
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 4900,
+        "gain_db": -7,
+        "q": 4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 8000,
+        "gain_db": -1,
+        "q": 0.71
+      }
+    ]
+  }
+}

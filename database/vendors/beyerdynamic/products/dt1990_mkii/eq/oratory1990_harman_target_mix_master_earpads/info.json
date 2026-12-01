@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target • Mix & Master earpads",
+  "link": "https://www.dropbox.com/scl/fi/xsr0le7o2qwtc1e3dooti/Beyerdynamic-DT1990-mk.II-Mix-Master-earpads.pdf?rlkey=tcor0b2hyhhytfzehwuvpugkp&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -6.5,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 6.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 190,
+        "gain_db": -1.6,
+        "q": 0.6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 610,
+        "gain_db": 2,
+        "q": 1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1100,
+        "gain_db": -0.6,
+        "q": 1.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2700,
+        "gain_db": 2,
+        "q": 5
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3500,
+        "gain_db": 3,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 3850,
+        "gain_db": -3,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5800,
+        "gain_db": -2.6,
+        "q": 5
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 8500,
+        "gain_db": -6,
+        "q": 2
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": -3,
+        "q": 0.71
+      }
+    ]
+  }
+}

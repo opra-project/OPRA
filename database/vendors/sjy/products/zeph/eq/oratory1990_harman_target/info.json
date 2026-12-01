@@ -1,0 +1,71 @@
+{
+  "author": "oratory1990",
+  "details": "Harman Target",
+  "link": "https://www.dropbox.com/scl/fi/gvzef7kaw2w4otfonl7o6/SJY-Zeph.pdf?rlkey=jsd6iv9tdun8xbdqe3mvqktz1&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -5.6,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": 5.5,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 340,
+        "gain_db": 1,
+        "q": 1.8
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1100,
+        "gain_db": -2.5,
+        "q": 1.2
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1600,
+        "gain_db": -1.2,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2200,
+        "gain_db": 1.5,
+        "q": 1.4
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 3000,
+        "gain_db": 6,
+        "q": 0.35
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5450,
+        "gain_db": -5.7,
+        "q": 2.4
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 7000,
+        "gain_db": -1,
+        "q": 6
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 11500,
+        "gain_db": -5,
+        "q": 3
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": -1,
+        "q": 0.71
+      }
+    ]
+  }
+}

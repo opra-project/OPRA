@@ -1,0 +1,59 @@
+{
+  "author": "oratory1990",
+  "details": "USound Target",
+  "link": "https://www.dropbox.com/scl/fi/it2duxyjm241z45agvdi3/Panasonic-RP-TCM125-USound-Target.pdf?rlkey=ljudwwg5ibe2me8d9sv5y802n&dl=0",
+  "type": "parametric_eq",
+  "parameters": {
+    "gain_db": -2,
+    "bands": [
+      {
+        "type": "low_shelf",
+        "frequency": 105,
+        "gain_db": -3,
+        "q": 0.71
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 230,
+        "gain_db": -7.2,
+        "q": 0.43
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 880,
+        "gain_db": 2.1,
+        "q": 1.1
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1250,
+        "gain_db": -0.5,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 1900,
+        "gain_db": 2,
+        "q": 2.7
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 2750,
+        "gain_db": -2.4,
+        "q": 3
+      },
+      {
+        "type": "peak_dip",
+        "frequency": 5300,
+        "gain_db": -4.4,
+        "q": 3.6
+      },
+      {
+        "type": "high_shelf",
+        "frequency": 10000,
+        "gain_db": 2,
+        "q": 0.71
+      }
+    ]
+  }
+}
